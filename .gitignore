@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Chroma vector DB
+chroma_db/
+
+# Scraped raw data & notebooks
+scraped_data/
+notebooks/
+
+# Cache and compiled Python files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter/IPython files
+.ipynb_checkpoints/
+
+# Local data storage
+data/
